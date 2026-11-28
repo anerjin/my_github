@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Merry Christmas 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#home" class="logo">🎄 Merry X-mas</a>
+    <nav>
+      <a href="#home">홈</a>
+      <a href="#countdown">카운트다운</a>
+      <a href="#events">즐길거리</a>
+      <a href="#wish">소원 트리</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Merry Christmas</h1>
+      <p>따뜻한 마음을 나누는 가장 반짝이는 계절</p>
+      <a href="#countdown" class="btn">크리스마스까지 얼마나 남았을까?</a>
+    </section>
+
+    <section id="countdown" class="section">
+      <h2>크리스마스 카운트다운</h2>
+      <div class="timer" aria-live="polite">
+        <div><span id="d">0</span><small>일</small></div>
+        <div><span id="h">0</span><small>시간</small></div>
+        <div><span id="m">0</span><small>분</small></div>
+        <div><span id="s">0</span><small>초</small></div>
+      </div>
+      <p id="today-msg" class="today" hidden>🎅 오늘은 크리스마스! 메리 크리스마스! 🎁</p>
+    </section>
+
+    <section id="events" class="section">
+      <h2>크리스마스 즐길거리</h2>
+      <div class="cards">
+        <article class="card"><span>🎁</span><h3>선물 교환</h3><p>소중한 사람에게 마음을 담은 작은 선물을 건네보세요.</p></article>
+        <article class="card"><span>🍪</span><h3>쿠키 굽기</h3><p>진저브레드 쿠키를 굽고 아이싱으로 꾸며보세요.</p></article>
+        <article class="card"><span>🎶</span><h3>캐럴 부르기</h3><p>좋아하는 캐럴을 틀고 다 함께 따라 불러보세요.</p></article>
+        <article class="card"><span>✨</span><h3>트리 장식</h3><p>전구와 오너먼트로 우리만의 트리를 완성해보세요.</p></article>
+      </div>
+    </section>
+
+    <section id="wish" class="section">
+      <h2>소원 트리</h2>
+      <p>올해 크리스마스 소원을 트리에 걸어보세요.</p>
+      <form id="wish-form">
+        <label for="wish-input" class="sr-only">소원</label>
+        <input id="wish-input" maxlength="60" placeholder="나의 소원은..." required>
+        <button class="btn" type="submit">걸기</button>
+      </form>
+      <ul id="wish-list" class="wishes"></ul>
+    </section>
+  </main>
+
+  <footer>© 2026 Merry Christmas · Made with ❤️</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
